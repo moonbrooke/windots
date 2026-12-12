@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FOURGRAPHS>
+  <FILTERGRAPH>
+    <FILTER uid="1" x="0.5" y="0.1" uiLastX="178" uiLastY="331">
+      <PLUGIN name="Audio Input" descriptiveName="" format="Internal" category="I/O devices"
+              manufacturer="JUCE" version="1.0" file="" uniqueId="246006c0"
+              isInstrument="0" fileTime="0" infoUpdateTime="0" numInputs="0"
+              numOutputs="2" isShell="0" uid="246006c0"/>
+      <STATE>0.</STATE>
+    </FILTER>
+    <FILTER uid="2" x="0.447098976109215" y="0.8467874794069192" uiLastX="141"
+            uiLastY="464">
+      <PLUGIN name="Audio Output" descriptiveName="" format="Internal" category="I/O devices"
+              manufacturer="JUCE" version="1.0" file="" uniqueId="724248cb"
+              isInstrument="0" fileTime="0" infoUpdateTime="0" numInputs="8"
+              numOutputs="0" isShell="0" uid="724248cb"/>
+      <STATE>0.</STATE>
+    </FILTER>
+    <FILTER uid="4" x="0.3993174061433447" y="0.700164744645799" uiLastX="461"
+            uiLastY="278">
+      <PLUGIN name="LoudMax" format="VST3" category="Fx|Dynamics" manufacturer="Thomas Mundt"
+              version="1.47.0.1" file="C:\Program Files\Common Files\VST3\LoudMax.vst3"
+              uniqueId="66155f87" isInstrument="0" fileTime="19ed0c56d20" infoUpdateTime="1a2684a299f"
+              numInputs="2" numOutputs="2" isShell="0" uid="9e4ed9f9"/>
+      <STATE>133.VMjLgvG....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.Ea0cVZtMEcgQWY9vSRC8Vav8lak4Fc9DiMt3hKtX1J1YCc1fyPt3hKt3hKt3hKt3BOujzPu0Fbu4VYtQmO77hUSQ0LPwVcmklaSQWXzUlO..</STATE>
+    </FILTER>
+    <FILTER uid="5" x="0.4232081911262799" y="0.4645799011532125" uiLastX="371"
+            uiLastY="214">
+      <PLUGIN name="Snap Heap" format="VST3" category="Fx" manufacturer="Kilohearts"
+              version="2.4.6" file="C:\Program Files\Common Files\VST3\Kilohearts\Snap Heap.vst3"
+              uniqueId="7b571e4f" isInstrument="0" fileTime="1a1d8f158a8" infoUpdateTime="1a2684a299f"
+              numInputs="4" numOutputs="2" isShell="0" uid="7a6d0d94"/>
+      <STATE>3872.VMjLgbwC...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.Ea0cVZtMEcgQWY9vSRC8Vav8lak4Fc9HCNwjiKA4hKt3hb0IjKt3BUK0jKAQkKtHDRl4hKl0TQoMVPt3hKt3hKt3hKt3hKt3hKt4hKt3hchoWQFM1ZzflV4gCagMWdzfGc20jSVg0Lv.GYJIDQrsVVBIVVGYiZYQ1Q3wTbrUUPFIDSvgUUEcTbgA0U2rFQyHCNmIEZpgFURs1QWgzX1PWT0TGYmYCcNo1M1sRdmckdGUjVvUlbIojSWEiRnsRa0YyQggFZnUzXyczRwAyJJQVctQGbVoGQ0kTMzHSbwoGN3UiQUk0YyQlMKEWdEMGNvDVX2XiMMQ0ZvLFTUwDVyfVb0okdVkGc1TSShQyQy4zavYULHE1b43lT5Qlb0cycJcER3s1TqHEcSAiRx.yJ1DSMN81b3PyZ1nVVwv1UWECLvojSpI2XTMWVMg2cro0bkQSRxUFLII2J2kULwQ0buczT5MVVWwlaUcTMI0zZiAya3YzXvjCbzciajEkawYkUzLTRvfFZCMDZq.WXFoUbwbSYwgyavEzTsYWSwTyXTM1LyPkMqbyQyESXwUzaxjUb1fEQGMiUUEUUWElTSYUVw8VQQcGbmcSUzA0SLgUSYMEbqzFZ1njRk4FRjY2M4wFctEkU54lVUISbZUFb04zU2bVbyMFYikUVgIUTYYCTgUGMkMid5EENyHyc3I2XoU0JnsDcZYSSWQFMskidMMTN3jENkQWSHkFY3jDd5ICS4kiSzPVTWYUXo0jSokGUuo0bIMEdJMUcKIGc0jkQEgVcqQSSvfkdvsTcybCLtgiXUclRWgCN2UiM1vFcAIyJPgFYJkEbvUFaykyUGQ0aI8DUVUVaPsjdnUzbtIEUKsjVS4jaKImVHEjdGAyPzf2LCk0ZkM0US0VNKUCdqfVXtTWVxgmQ3PDVjgEYTo1XxMWUTUFVhAyc4Eyc081ck0VRQQmUhMGY4PUXKMWb4PVVt8VUSMUNIAWRqQDSw4xclgETLgjQDMDZAcmYXAESHYDQCgVP2YFVPwDRFQzPnEzclgETLgjQDMDZAcmYXAESHYDQCgVP2YFVPwDRFQzPnEzclgETLgjQDMDZAcmYXAESHYDQCgVP2YFVPwDRFQzPnkUU2o2JxD1QvECUqImL0QWSwrjXWwlaXcWQ2ciY1I1JS0zX3kTM1LyMzcmMv3lLiYSbqfGNUMyR2LiXvjVP4.2aPQ0aJIlL18TY20jUTIEavkUMvgkSUgScNo0crMlM4UWMwrFSjcUS0E2a4PVXgY0cqo0S5ojRhISU5kCbX0TVhYmU0gldEwDQXQGYJMCa3nUSyESQ2.yMO8zJ47lUFQ1XkMmUsUVbkMWL3T2M0U1M0XFZ2T2P1EmdOEjLHgUaQsxRFIGLXYGNCEiVhcGLDQ1ZzY2JRMjMZ0laNkmXucUchwFYUU1UzwjKxjDdvLDRGwTTRAUR3Q0cl0FcZwFM1EmdvASNKIVdVMlVgokV1nzZjg1R0.2RX8zc3LFLVkSVkM2UsYzTVQSL0QGSgcTQqXlVxLiaWgkQ5ImYR0Vc0A0JOc0X401PJASQUAiT3vTc0QSSPQWVwrxYzTVYwshSWcWUq0zbmszUKkmRWImQx.SR3XCYLQ1ZqU1JkkiLqXFRqgzZHsFR3bEcHMVZ3jWQQQGRyQmXN0jL3flbz4hU3MyYOIkQ3TFRMYDSxTkavoTdDASLRM2LAU1axjUcgYCZ4LlaSIWYF4jdt.0RREyJhM1LqUGLiMSU0AyXybTYwYicwUVb1XWXjEmM18DNVIyYkkCLvb1TwwzbwzVc0nWL2fFdn81Xm4TQ0PCZCYSU0nVavgUa2bmY1QCQgcGMoUVMIc0XykiMg0lXVsRaDcTTlYiQygybtDlMpU0YDAmVvkWLZAyYCgWMzLlMK0lXWI2J2LyaYIEaNUkTPoET5M2TUwFSt4FLw.CN2jCZ4byZjk1YgQzSwPSdN0lZvbib4Q0aowzJCsjS2jmZnQmXYMWS0UiSrk1bvMkK3bWV3g1P4Y1MoEFYvgDLq8VLWszZAM2SY0lbtQ0SCcWMiUWYrIGNrsVcVY1Y4vDR2nVQxrTdJE2MEgicYUmT5QyLxgGN1fyQnYyRJE1MXk0TrIVYyflXVQzbyg1coc1X2cDcXE2Ug0zQuYCZOI2XVM1TVQSUhomdu8DMiMCQmkSVTkkTQklXzcESrc0U40jTQQFax8VV4PzQ0oGZKkDQpoEdwbUMqUEbNEiLCoUcOQlcZUmSPUGVM8FMXkkM34zLPMmVWgFc4fSYjw1MOkmV2jVR1PkLOIFT2ETVMMFbMU2UNMETgM1ZqPEVK0lSvbiKJcmZDYzb0PVcRMGNKsBNUYmdAQVQyglYqcTTCwVMwYSd4IlTSQVVzLyM4kScRU0U0HTd3.CaEczRk0VUqPENxPzXoQlZHgkauEWUq8lVkoTRWUFUiUEL1YiX14jSYwzaFICLYYCdAYSQy0jc4UybrESUrYCM0cmYzYGSAUCZvX0TMomPwgyJwA2biIWc3fmQGUzPpg0c4DmQvwVcTsRNRgSX2YWYWcGa3gVYgIkaAEkazLDTwnmUTw1SRoUX0IlT1E2JqoTXzD1RZIUQ3TEYwLzMhgyL5MUPhUGS5Y2Szj0UOASP3P2c17lQ0HSbV8Vb1QmP3XSVYckTXQVM1HENSo0QVIFcTQkUGUjarkUV3MCaJ8lXxjDawwDUxnFMOU1bqD2TWk0ZqX1c0TmLugUbFYiLSokViAWNMEzQzMDdvYyM0AUQCgCMZMjao8jKhU1ajUWcGIDd3ACMMkGY3EWaS0FLvYWazzzM2ASXyD1ZWY1PWsRZ30VaSMTXtYSTDE2J2MyR0nWYvciUNMDSPUFMvMFbpomdvPlX0MGRxTCaTMTSSY1P0HCcOMlbWMGY1oEdMcGbQ8jMzPWURIFcwXzL2wFSzLTMoEyZwo0P3gUc1MDNrEVSSUkXx71QzIzMqXjLpYlKJYkcGklKkQzM2cmKGcST1cTPkQzMQY2QAUFQ2DkcGETYDcST1czQJ4xMQY2QAUFQ2D0U1DTYDcST1cTPkQzMQY2QAUFQ2DkcGETYDcyc2gVPkQzMQY2QAUFQ2DkcGETYLoUNZojcGETYDcST1cTPkQzMQY2QAUlXLAiK4LCSs4RNHMSZl8jQAkCRyjlYOYTP4fzLoY1SBkCRyjVTl8jP4fzLoY1SBkCVDMSZQY1SBkCRyjVTl8jP4LCTxUDQmY1SBkCRyjlYOITNtICbGY2QAUFQ2DkcGETYDcST1cTSoglYOITNHMSZl8jP43VRrETYDcST1czSxPjVPQjP4fzLoY1SBkCRyjFYwQlKkQzMQY2QAUFQ2DkcGETY5wjRBkCRyjlYOITNHMSZrgkQ2DkcGETY2H1TtETTHMSZl8jP4fzLoY1S0LWMAcST1cTPkQzMQY2QAUFQ2DUdtgzLoY1SBkCRyjlYOoEZYY2QAUFQ2bWdMclQDclYOITNHMSZl8jP43lLvcjcGETYDcST1cTPkQzMQY2QMkFZl8jP4fzLoY1SBkiaIwVPkQzMQY2QOICQZAEQBkCRyjlYOITNHMSZjEGYtTFQ2DkcGETYDcST1cTPkoGSJITNHMSZl8jP4fzLowFVFcST1cTPkciXS4VPQgzLoY1SBkCRyjlYOUyb0DzMQY2QAUFQ2DkcGETYDcST44FRyjlYOITNHMSZl8jVnkkcGETYDcyc40zYFQzYl8jP4fzLoY1SBkiax.2Q1cTPkQzMQY2QAUFQ2DkcG0TZnY1SBkCRyjlYOITNtkDaAUFQ2DkcG8jLDoETDITNHMSZl8jP4fzLoQVbj4RYDcST1cTPkQzMQY2QAUldLojP4fzLoY1SBkCRyjFaXYzMQY2QAU1MhMkaAEERyjlYOITNHMSZl8TMyUSP2DkcGETYDcST1cTPkQzMQkmaHMSZl8jP4fzLoY1SZgVV1cTPkQzM2kWSmYDQmY1SBkCRyjlYOITNtICbGY2QAUFQ2DkcGETYDcST1cTSoglYOITNHMSZl8jP43VRrETYDcST1czSxPjVPQjP4fzLoY1SBkCRyjFYwQlKkQzMQY2QAUFQ2DkcGETY5wjRBkCRyjlYOITNHMSZrgkQ2DkcGETY2H1TtETTHMSZl8jP4fzLoY1S0LWMAcST1cTPkQzMQY2QAUFQ2DUdtgzLoY1SBkCRyjlYOoEZYY2QAUFQ2bWdMclQDclYOITNHMSZq.mYOA2J4MGNUQWYOIkMDUENCcjTZojMvM0Z3j1JkMWcjsBRt7zcCEkMp4hRo8jcKYlc1PkbHUGYToVUlQTXNoDSQ4lVBUCLQ4DaLEVanslbqkzRWoFMUMCVZMSasszMk8VaIkCcqfCS5A0Js8zbLIySTIiK2PFd4TGLYUlLvMzRmIyJqrFRwM2LhM2Z2EWPtQWMYYlUmgENUo1YvXiQHUzRNMCUrciYjgzXzAyZoYTURc2XrgSLqjlVTQidYcyZKwDRssRLpkWajg0YNwlTv7DbSshcREGaFUFduQ2YI8jXToTdVcWQVc2QkUGRwsjX08lcGsRNR4TVZIWYxQWZDMzJ5MFMKYCazLVMjASZZ4DdSUWUPo1PJgEYxPmTtQmTkk0QYkSdnEVMqXybjcWYZUSYmITNkkzXoICR0nWdAgiUTU2c5U0cqPVcDISYyUETUwlZPsRVyf2Q0XTaPUiLzYSUMc1TkY0aCMUcrMWYgQVXBMUMYI2Z0gWPFolPREzalQETJgTQpIjTA8lYTAkRHUjZBIUPuYFUPoDREolPREzalQETJgTQpIjTA8lYTAkRHUjZBIUPucSbsQUMqXybCAyXyoUM3rRQNglQ0sxJBUVNMI1RNcENtsxSiQGd5wTagwlRPslUWYURZokdqgyMr0lL2rhKt.iTGYlKtbkc3LFLu4hKtPzY0EjKtP0REYlKt3hKE4hYtHDRt3BVScGVW4hXAIiLU0lPt3BTDkiQt3hRt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3RdQcEV5UEaKAWSxDFcAAiTEgkKt3hKt3RPt.kKtX1Pt3hKPEmRt3hKt3hK77RRC8Vav8lak4Fc9vyKVMEUy.Ea0cVZtMEcgQWY9..</STATE>
+    </FILTER>
+    <CONNECTION srcFilter="1" srcChannel="0" dstFilter="5" dstChannel="0" volume="1.0"/>
+    <CONNECTION srcFilter="1" srcChannel="1" dstFilter="5" dstChannel="1" volume="1.0"/>
+    <CONNECTION srcFilter="4" srcChannel="0" dstFilter="2" dstChannel="0" volume="1.0"/>
+    <CONNECTION srcFilter="4" srcChannel="1" dstFilter="2" dstChannel="1" volume="1.0"/>
+    <CONNECTION srcFilter="5" srcChannel="0" dstFilter="4" dstChannel="0" volume="1.0"/>
+    <CONNECTION srcFilter="5" srcChannel="1" dstFilter="4" dstChannel="1" volume="1.0"/>
+  </FILTERGRAPH>
+  <FILTERGRAPH>
+    <FILTER uid="1" x="0.5" y="0.1" uiLastX="0" uiLastY="0">
+      <PLUGIN name="Audio Input" descriptiveName="" format="Internal" category="I/O devices"
+              manufacturer="JUCE" version="1.0" file="" uniqueId="246006c0"
+              isInstrument="0" fileTime="0" infoUpdateTime="0" numInputs="0"
+              numOutputs="8" isShell="0" uid="246006c0"/>
+      <STATE>0.</STATE>
+    </FILTER>
+    <FILTER uid="2" x="0.475" y="0.8993055555555556" uiLastX="0" uiLastY="0">
+      <PLUGIN name="Audio Output" descriptiveName="" format="Internal" category="I/O devices"
+              manufacturer="JUCE" version="1.0" file="" uniqueId="724248cb"
+              isInstrument="0" fileTime="0" infoUpdateTime="0" numInputs="8"
+              numOutputs="0" isShell="0" uid="724248cb"/>
+      <STATE>0.</STATE>
+    </FILTER>
+  </FILTERGRAPH>
+  <FILTERGRAPH>
+    <FILTER uid="1" x="0.5" y="0.1" uiLastX="0" uiLastY="0">
+      <PLUGIN name="Audio Input" descriptiveName="" format="Internal" category="I/O devices"
+              manufacturer="JUCE" version="1.0" file="" uniqueId="246006c0"
+              isInstrument="0" fileTime="0" infoUpdateTime="0" numInputs="0"
+              numOutputs="8" isShell="0" uid="246006c0"/>
+      <STATE>0.</STATE>
+    </FILTER>
+    <FILTER uid="2" x="0.5" y="0.9" uiLastX="0" uiLastY="0">
+      <PLUGIN name="Audio Output" descriptiveName="" format="Internal" category="I/O devices"
+              manufacturer="JUCE" version="1.0" file="" uniqueId="724248cb"
+              isInstrument="0" fileTime="0" infoUpdateTime="0" numInputs="8"
+              numOutputs="0" isShell="0" uid="724248cb"/>
+      <STATE>0.</STATE>
+    </FILTER>
+  </FILTERGRAPH>
+  <FILTERGRAPH>
+    <FILTER uid="1" x="0.5" y="0.1" uiLastX="0" uiLastY="0">
+      <PLUGIN name="Audio Input" descriptiveName="" format="Internal" category="I/O devices"
+              manufacturer="JUCE" version="1.0" file="" uniqueId="246006c0"
+              isInstrument="0" fileTime="0" infoUpdateTime="0" numInputs="0"
+              numOutputs="8" isShell="0" uid="246006c0"/>
+      <STATE>0.</STATE>
+    </FILTER>
+    <FILTER uid="2" x="0.5" y="0.9" uiLastX="0" uiLastY="0">
+      <PLUGIN name="Audio Output" descriptiveName="" format="Internal" category="I/O devices"
+              manufacturer="JUCE" version="1.0" file="" uniqueId="724248cb"
+              isInstrument="0" fileTime="0" infoUpdateTime="0" numInputs="8"
+              numOutputs="0" isShell="0" uid="724248cb"/>
+      <STATE>0.</STATE>
+    </FILTER>
+  </FILTERGRAPH>
+</FOURGRAPHS>
