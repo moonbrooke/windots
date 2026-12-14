@@ -1,7 +1,7 @@
 {
     "$help": "https://aka.ms/terminal-documentation",
     "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions": 
+    "actions":
     [
         {
             "command": "openTabRenamer",
@@ -15,17 +15,13 @@
     "copyFormatting": "none",
     "copyOnSelect": false,
     "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
-    "disabledProfileSources": 
+    "disabledProfileSources":
     [
         "Windows.Terminal.Azure"
     ],
     "initialCols": 130,
-    "keybindings": 
+    "keybindings":
     [
-        {
-            "id": null,
-            "keys": "ctrl+tab"
-        },
         {
             "id": null,
             "keys": "ctrl+shift+tab"
@@ -35,16 +31,12 @@
             "keys": "ctrl+c"
         },
         {
+            "id": null,
+            "keys": "ctrl+tab"
+        },
+        {
             "id": "Terminal.FindText",
             "keys": "ctrl+shift+f"
-        },
-        {
-            "id": "Terminal.PrevTab",
-            "keys": "ctrl+shift+left"
-        },
-        {
-            "id": "Terminal.DuplicatePaneAuto",
-            "keys": "alt+shift+d"
         },
         {
             "id": null,
@@ -53,6 +45,14 @@
         {
             "id": "Terminal.NextTab",
             "keys": "ctrl+shift+right"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        },
+        {
+            "id": "Terminal.PrevTab",
+            "keys": "ctrl+shift+left"
         },
         {
             "id": "Terminal.ClosePane",
@@ -75,21 +75,21 @@
             "keys": "alt+vk(25)"
         }
     ],
-    "newTabMenu": 
+    "newTabMenu":
     [
         {
             "type": "remainingProfiles"
         }
     ],
-    "profiles": 
+    "profiles":
     {
-        "defaults": 
+        "defaults":
         {
             "bellStyle": "none",
             "colorScheme": "Tokyo Night",
             "cursorShape": "vintage",
             "experimental.retroTerminalEffect": false,
-            "font": 
+            "font":
             {
                 "face": "IosevkaTerm Nerd Font Mono",
                 "weight": "semi-bold"
@@ -98,7 +98,7 @@
             "scrollbarState": "hidden",
             "useAcrylic": false
         },
-        "list": 
+        "list":
         [
             {
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
@@ -176,11 +176,17 @@
                 "hidden": false,
                 "name": "Developer PowerShell for VS 2022",
                 "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{470ef041-5f39-5f9c-82eb-14bf298355ba}",
+                "hidden": false,
+                "name": "archlinux",
+                "source": "Microsoft.WSL"
             }
         ]
     },
     "rendering.graphicsAPI": "direct3d11",
-    "schemes": 
+    "schemes":
     [
         {
             "background": "#24273A",
@@ -255,23 +261,23 @@
     "showTabsFullscreen": false,
     "tabWidthMode": "equal",
     "theme": "Tokyo Night",
-    "themes": 
+    "themes":
     [
         {
             "name": "Catppuccin Macchiato",
-            "tab": 
+            "tab":
             {
                 "background": "#24273AFF",
                 "iconStyle": "default",
                 "showCloseButton": "always",
                 "unfocusedBackground": null
             },
-            "tabRow": 
+            "tabRow":
             {
                 "background": "#1E2030FF",
                 "unfocusedBackground": "#181926FF"
             },
-            "window": 
+            "window":
             {
                 "applicationTheme": "dark",
                 "experimental.rainbowFrame": false,
@@ -282,19 +288,19 @@
         },
         {
             "name": "Catppuccin Mocha",
-            "tab": 
+            "tab":
             {
                 "background": "#1E1E2EFF",
                 "iconStyle": "default",
                 "showCloseButton": "always",
                 "unfocusedBackground": null
             },
-            "tabRow": 
+            "tabRow":
             {
                 "background": "#181825FF",
                 "unfocusedBackground": "#11111BFF"
             },
-            "window": 
+            "window":
             {
                 "applicationTheme": "dark",
                 "experimental.rainbowFrame": false,
@@ -305,19 +311,19 @@
         },
         {
             "name": "Tokyo Night",
-            "tab": 
+            "tab":
             {
                 "background": "#1A1B26FF",
                 "iconStyle": "default",
                 "showCloseButton": "always",
                 "unfocusedBackground": null
             },
-            "tabRow": 
+            "tabRow":
             {
                 "background": "#11111BFF",
                 "unfocusedBackground": "#11111BFF"
             },
-            "window": 
+            "window":
             {
                 "applicationTheme": "dark",
                 "experimental.rainbowFrame": false,
